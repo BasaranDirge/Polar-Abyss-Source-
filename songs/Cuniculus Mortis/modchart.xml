@@ -1,0 +1,83 @@
+<Modchart>
+	<Init>
+		<Shader camHUD="false" camOther="false" camGame="true" shader="BarsEffect" name="CINEMATIC" color="#545454">
+			<Property value="0.5" name="effect"/>
+		</Shader>
+		<Shader camHUD="false" camOther="false" camGame="true" shader="barscolor" name="CINEMATIC(1)" color="#545454">
+			<Property value="0" name="angle1"/>
+			<Property value="0" name="angle2"/>
+			<Property value="0" name="effect2"/>
+			<Property value="0" name="effect"/>
+		</Shader>
+		<Shader camHUD="true" camOther="false" camGame="true" shader="VHSEffect" name="vhs" color="#545454">
+			<Property value="0.005" name="chromStrength"/>
+			<Property value="4" name="iTime"/>
+			<Property value="1" name="effect"/>
+		</Shader>
+		<Shader camHUD="true" camOther="false" camGame="true" shader="godray" name="godarys" color="#545454">
+			<Property value="0" name="weight"/>
+			<Property value="0" name="density"/>
+			<Property value="4" name="iTime"/>
+			<Property value="1" name="decay"/>
+			<Property value="1" name="exposure"/>
+		</Shader>
+		<Shader camHUD="true" camOther="false" camGame="true" shader="GlitchEffect" name="Glitch" color="#545454">
+			<Property value="0" name="iTime"/>
+			<Property value="0.2" name="strength"/>
+		</Shader>
+		<Shader camHUD="true" camOther="false" camGame="true" shader="M/color" name="Colors" color="#545454">
+			<Property value="1" name="contrast"/>
+			<Property value="1" name="saturation"/>
+			<Property value="0" name="temperature"/>
+		</Shader>
+		<Shader camHUD="true" camOther="false" camGame="true" shader="colorswap" name="Colors-2" color="#545454">
+			<Property value="-1" name="brt"/>
+			<Property value="0" name="sat"/>
+			<Property value="0" name="hue"/>
+		</Shader>
+		<Modifier strumID="-1" strumLineID="1" value="0" name="XBF" modifier="x" color="#545454"/>
+		<Modifier strumID="-1" strumLineID="0" value="0" name="XDAD" modifier="x" color="#545454"/>
+		<Modifier strumID="-1" strumLineID="-1" value="0" name="InvertAngle" modifier="fusionreactor/InvertIncomingAngle" color="#545454"/>
+		<Modifier strumID="-1" strumLineID="-1" value="0" name="NMV1" modifier="tipsy" color="#545454">
+			<SubMod value="2" name="speed"/>
+		</Modifier>
+		<Modifier strumID="-1" strumLineID="-1" value="0" name="NMV2" modifier="drunk" color="#545454">
+			<SubMod value="100" name="time"/>
+			<SubMod value="5" name="speed"/>
+		</Modifier>
+		<Modifier strumID="-1" strumLineID="0" value="0" name="ALPHADAD" modifier="alpha" color="#545454"/>
+		<Modifier strumID="-1" strumLineID="0" value="0" name="BOOSTDAD" modifier="boost" color="#545454"/>
+	</Init>
+	<Events>
+		<Event step="0" time="0" value="-325" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="0" name="XBF"/>
+		<Event step="0" time="0" value="-0.6" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="0" name="ALPHADAD"/>
+		<Event step="0" time="16" value="0.2" property="effect" ease="expoOut" type="tweenShaderProperty" startValue="0.5" name="CINEMATIC"/>
+		<Event step="0" time="16" value="0.2" property="effect2" ease="expoOut" type="tweenShaderProperty" startValue="0" name="CINEMATIC(1)"/>
+		<Event step="0" time="0" value="-1" property="temperature" ease="cubeInOut" type="tweenShaderProperty" startValue="0" name="Colors"/>
+		<Event step="0" time="0" value="0.7" property="saturation" ease="cubeInOut" type="tweenShaderProperty" startValue="1" name="Colors"/>
+		<Event step="0" time="0" value="0" property="brt" ease="cubeInOut" type="tweenShaderProperty" startValue="-1" name="Colors-2"/>
+		<Event step="0" time="0" value="1.5" property="contrast" ease="cubeInOut" type="tweenShaderProperty" startValue="1" name="Colors"/>
+		<Event step="0" time="0" value="310" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="0" name="XDAD"/>
+		<Event step="0" time="0" value="1" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="0" name="BOOSTDAD"/>
+		<Event step="104" time="8" value="0" property="effect" ease="expoInOut" type="tweenShaderProperty" startValue="0.2" name="CINEMATIC"/>
+		<Event step="120" time="16" value="0" property="temperature" ease="expoInOut" type="tweenShaderProperty" startValue="-1" name="Colors"/>
+		<Event step="128" time="8" value="0" property="weight" ease="expoOut" type="tweenShaderProperty" startValue="1" name="godarys"/>
+		<Event step="240" time="16" value="1" property="contrast" ease="expoIn" type="tweenShaderProperty" startValue="1.5" name="Colors"/>
+		<Event step="240" time="16" value="1" property="saturation" ease="expoIn" type="tweenShaderProperty" startValue="0.7" name="Colors"/>
+		<Event step="248" time="8" value="2" property="density" ease="expoIn" type="tweenShaderProperty" startValue="0" name="godarys"/>
+		<Event step="248" time="8" value="5" property="weight" ease="expoIn" type="tweenShaderProperty" startValue="0" name="godarys"/>
+		<Event step="248" time="16" value="0" property="strength" ease="expoInOut" type="tweenShaderProperty" startValue="0.2" name="Glitch"/>
+		<Event step="248" time="8" value="0" property="effect" ease="expoIn" type="tweenShaderProperty" startValue="1" name="vhs"/>
+		<Event step="248" time="16" value="0" property="effect2" ease="elasticInOut" type="tweenShaderProperty" startValue="0.2" name="CINEMATIC(1)"/>
+		<Event step="256" time="4" value="0.5" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="0" name="NMV2"/>
+		<Event step="256" time="16" value="1" property="saturation" ease="expoOut" type="tweenShaderProperty" startValue="1.4" name="Colors"/>
+		<Event step="256" time="16" value="1" property="contrast" ease="expoOut" type="tweenShaderProperty" startValue="3" name="Colors"/>
+		<Event step="256" time="16" value="1" property="density" ease="expoOut" type="tweenShaderProperty" startValue="2" name="godarys"/>
+		<Event step="256" time="16" value="1" property="weight" ease="expoOut" type="tweenShaderProperty" startValue="5" name="godarys"/>
+		<Event step="256" time="4" value="0.5" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="0" name="NMV1"/>
+		<Event step="256" time="16" value="0" property="value" ease="backOut" type="tweenModifierValue" startValue="310" name="XDAD"/>
+		<Event step="256" time="16" value="0" property="value" ease="backOut" type="tweenModifierValue" startValue="-325" name="XBF"/>
+		<Event step="508" time="8" value="0" property="value" ease="circInOut" type="tweenModifierValue" startValue="0.5" name="NMV2"/>
+		<Event step="508" time="8" value="0" property="value" ease="circInOut" type="tweenModifierValue" startValue="0.5" name="NMV1"/>
+	</Events>
+</Modchart>

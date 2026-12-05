@@ -1,0 +1,14 @@
+{
+	"opponentModeAllowed": true,
+	"icon": "face",
+	"difficulties": [
+		"scrapped"
+	],
+	"color": "#000000",
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "Scrapped RI",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 186
+}

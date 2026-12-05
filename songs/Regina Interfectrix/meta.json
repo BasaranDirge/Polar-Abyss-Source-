@@ -1,0 +1,14 @@
+{
+	"opponentModeAllowed": false,
+	"icon": "face",
+	"difficulties": [
+		"hard"
+	],
+	"color": "#2BADD4",
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "KILLERQUEEN",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 178
+}

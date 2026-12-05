@@ -1,0 +1,15 @@
+{
+	"customValues": {},
+	"color": "#B82727",
+	"opponentModeAllowed": false,
+	"icon": "face",
+	"difficulties": [
+		"normal"
+	],
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "DEATHTUNNEL",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 120
+}

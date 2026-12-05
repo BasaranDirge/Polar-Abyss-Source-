@@ -1,0 +1,232 @@
+<Modchart>
+	<Init>
+		<Shader camHUD="true" camOther="false" camGame="true" shader="GlitchEffect" name="Glitch" color="#545454">
+			<Property value="0" name="iTime"/>
+			<Property value="0.1" name="strength"/>
+		</Shader>
+		<Shader camHUD="true" camOther="false" camGame="true" shader="M/color" name="Colors" color="#545454">
+			<Property value="1.5" name="contrast"/>
+			<Property value="0.7" name="saturation"/>
+			<Property value="-0.5" name="temperature"/>
+		</Shader>
+		<Shader camHUD="true" camOther="false" camGame="true" shader="VHSEffect" name="VHS" color="#545454">
+			<Property value="0.005" name="chromStrength"/>
+			<Property value="0" name="iTime"/>
+			<Property value="0" name="effect"/>
+		</Shader>
+		<Shader camHUD="false" camOther="false" camGame="true" shader="barscolor" name="Cinematic" color="#545454">
+			<Property value="0" name="angle1"/>
+			<Property value="0" name="angle2"/>
+			<Property value="0" name="effect2"/>
+			<Property value="0" name="effect"/>
+		</Shader>
+		<Shader camHUD="true" camOther="false" camGame="true" shader="godray" name="GODRAYS" color="#545454">
+			<Property value="0" name="weight"/>
+			<Property value="0" name="density"/>
+			<Property value="0" name="iTime"/>
+			<Property value="1" name="decay"/>
+			<Property value="1" name="exposure"/>
+		</Shader>
+		<Shader camHUD="false" camOther="false" camGame="true" shader="MirrorRepeatEffect" name="Mirror" color="#545454">
+			<Property value="0" name="x"/>
+			<Property value="0" name="y"/>
+			<Property value="0" name="angle"/>
+			<Property value="1" name="zoom"/>
+		</Shader>
+		<Shader camHUD="false" camOther="false" camGame="true" shader="ChessMania" name="CHESS" color="#545454">
+			<Property value="0" name="transparency"/>
+			<Property value="10" name="chessSize"/>
+			<Property value="0.5" name="fisheyeStrength"/>
+			<Property value="1" name="directionY"/>
+			<Property value="1" name="chessGlow"/>
+			<Property value="0" name="iTime"/>
+			<Property value="100" name="borderWidthX"/>
+			<Property value="1" name="direction"/>
+			<Property value="100" name="borderWidthY"/>
+		</Shader>
+		<Shader camHUD="true" camOther="false" camGame="false" shader="MirrorRepeatEffect" name="MirrorNotes" color="#545454">
+			<Property value="0" name="x"/>
+			<Property value="0" name="y"/>
+			<Property value="0" name="angle"/>
+			<Property value="1" name="zoom"/>
+		</Shader>
+		<Modifier strumID="-1" strumLineID="-1" value="-1" name="ALPHA" modifier="alpha" color="#545454"/>
+		<Modifier strumID="-1" strumLineID="-1" value="0" name="yALL" modifier="y" color="#545454"/>
+		<Modifier strumID="-1" strumLineID="1" value="0" name="xBF" modifier="x" color="#545454"/>
+		<Modifier strumID="-1" strumLineID="0" value="0" name="xDAD" modifier="x" color="#545454"/>
+		<Modifier strumID="-1" strumLineID="-1" value="0" name="NMV1" modifier="tipsy" color="#545454">
+			<SubMod value="1" name="speed"/>
+		</Modifier>
+		<Modifier strumID="-1" strumLineID="-1" value="0" name="NMV2" modifier="drunk" color="#545454">
+			<SubMod value="8" name="time"/>
+			<SubMod value="5" name="speed"/>
+		</Modifier>
+		<Modifier strumID="-1" strumLineID="-1" value="0" name="XSPLIT" modifier="xSplit" color="#545454"/>
+		<Modifier strumID="-1" strumLineID="-1" value="0" name="YSPLIT" modifier="ySplit" color="#545454"/>
+		<Modifier strumID="-1" strumLineID="-1" value="0" name="Rotate" modifier="strumLineRotate" color="#545454">
+			<SubMod value="0" name="z"/>
+			<SubMod value="0" name="x"/>
+			<SubMod value="0" name="y"/>
+		</Modifier>
+		<Modifier strumID="-1" strumLineID="-1" value="0" name="ZNOTE" modifier="angleZ" color="#545454"/>
+		<Modifier strumID="-1" strumLineID="0" value="0" name="YDAD" modifier="y" color="#545454"/>
+		<Modifier strumID="-1" strumLineID="-1" value="0" name="xALL" modifier="x" color="#545454"/>
+		<Modifier strumID="-1" strumLineID="-1" value="0" name="ZPar" modifier="ZintercaledPar" color="#545454"/>
+		<Modifier strumID="-1" strumLineID="-1" value="0" name="ZImpar" modifier="ZintercaledImpar" color="#545454"/>
+		<Modifier strumID="-1" strumLineID="0" value="0" name="ANGLEZNOTESDAD" modifier="incomingAngleZ" color="#545454"/>
+	</Init>
+	<Events>
+		<Event step="0" time="16" value="0.2" property="effect2" ease="expoOut" type="tweenShaderProperty" startValue="0" name="Cinematic"/>
+		<Event step="0" time="0" value="-1000" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="0" name="yALL"/>
+		<Event step="0" time="12" value="0.1" property="strength" ease="expoOut" type="tweenShaderProperty" startValue="0" name="Glitch"/>
+		<Event step="0" time="32" value="5" property="effect" ease="expoIn" type="tweenShaderProperty" startValue="0" name="VHS"/>
+		<Event step="0" time="12" value="0.005" property="chromStrength" ease="expoOut" type="tweenShaderProperty" startValue="0" name="VHS"/>
+		<Event step="12" time="20" value="2" property="chromStrength" ease="expoIn" type="tweenShaderProperty" startValue="0.005" name="VHS"/>
+		<Event step="12" time="20" value="10" property="strength" ease="expoIn" type="tweenShaderProperty" startValue="0.1" name="Glitch"/>
+		<Event step="16" time="8" value="1" property="effect2" ease="expoIn" type="tweenShaderProperty" startValue="0.2" name="Cinematic"/>
+		<Event step="32" time="0" value="-1000" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="0" name="xDAD"/>
+		<Event step="32" time="32" value="0.2" property="effect2" ease="expoOut" type="tweenShaderProperty" startValue="1" name="Cinematic"/>
+		<Event step="32" time="0" value="-325" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="0" name="xBF"/>
+		<Event step="32" time="16" value="1" property="effect" ease="expoOut" type="tweenShaderProperty" startValue="5" name="VHS"/>
+		<Event step="32" time="16" value="0.01" property="chromStrength" ease="expoOut" type="tweenShaderProperty" startValue="2" name="VHS"/>
+		<Event step="32" time="16" value="0.1" property="strength" ease="expoOut" type="tweenShaderProperty" startValue="10" name="Glitch"/>
+		<Event step="240" time="4" value="1" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="0" name="ALPHA"/>
+		<Event step="268" time="8" value="0.7" property="value" ease="expoInOut" type="tweenModifierValue" startValue="0" name="NMV1"/>
+		<Event step="272" time="8" value="0.5" property="effect" ease="expoIn" type="tweenShaderProperty" startValue="0" name="Cinematic"/>
+		<Event step="272" time="8" value="0" property="value" ease="expoOut" type="tweenModifierValue" startValue="-1000" name="yALL"/>
+		<Event step="280" time="16" value="1" property="value" ease="expoInOut" type="tweenModifierValue" startValue="0" name="NMV2"/>
+		<Event step="288" time="16" value="0.2" property="effect" ease="expoOut" type="tweenShaderProperty" startValue="0.5" name="Cinematic"/>
+		<Event step="400" time="32" value="0" property="value" ease="expoInOut" type="tweenModifierValue" startValue="-325" name="xBF"/>
+		<Event step="400" time="16" value="1" property="speed" ease="circInOut" type="tweenModifierValue" startValue="5" name="NMV2"/>
+		<Event step="400" time="8" value="0.5" property="effect2" ease="expoIn" type="tweenShaderProperty" startValue="0.2" name="Cinematic"/>
+		<Event step="408" time="8" value="0" property="value" ease="expoOut" type="tweenModifierValue" startValue="0.7" name="NMV1"/>
+		<Event step="408" time="8" value="0" property="value" ease="expoOut" type="tweenModifierValue" startValue="1" name="NMV2"/>
+		<Event step="408" time="4" value="0.2" property="effect2" ease="expoOut" type="tweenShaderProperty" startValue="0.5" name="Cinematic"/>
+		<Event step="412" time="4" value="0" property="effect2" ease="expoIn" type="tweenShaderProperty" startValue="0.2" name="Cinematic"/>
+		<Event step="416" time="16" value="0" property="value" ease="expoOut" type="tweenModifierValue" startValue="-1000" name="xDAD"/>
+		<Event step="416" time="16" value="0.1" property="effect" ease="expoOut" type="tweenShaderProperty" startValue="0.2" name="Cinematic"/>
+		<Event step="520" time="8" value="0.5" property="effect" ease="expoIn" type="tweenShaderProperty" startValue="0.1" name="Cinematic"/>
+		<Event step="528" time="32" value="1.5" property="value" ease="quintInOut" type="tweenModifierValue" startValue="0" name="NMV2"/>
+		<Event step="528" time="32" value="4" property="speed" ease="expoInOut" type="tweenModifierValue" startValue="1" name="NMV2"/>
+		<Event step="536" time="8" value="0" property="effect" ease="circIn" type="tweenShaderProperty" startValue="1" name="VHS"/>
+		<Event step="536" time="8" value="2" property="weight" ease="expoIn" type="tweenShaderProperty" startValue="0" name="GODRAYS"/>
+		<Event step="536" time="8" value="4" property="density" ease="expoIn" type="tweenShaderProperty" startValue="0" name="GODRAYS"/>
+		<Event step="536" time="8" value="2" property="exposure" ease="expoIn" type="tweenShaderProperty" startValue="1" name="GODRAYS"/>
+		<Event step="536" time="8" value="0" property="temperature" ease="circIn" type="tweenShaderProperty" startValue="-0.5" name="Colors"/>
+		<Event step="536" time="8" value="0" property="strength" ease="circIn" type="tweenShaderProperty" startValue="0.1" name="Glitch"/>
+		<Event step="536" time="8" value="1" property="saturation" ease="circIn" type="tweenShaderProperty" startValue="0.7" name="Colors"/>
+		<Event step="536" time="8" value="1" property="contrast" ease="circIn" type="tweenShaderProperty" startValue="1.5" name="Colors"/>
+		<Event step="544" time="4" value="0" property="value" ease="circOut" type="tweenModifierValue" startValue="-20" name="XSPLIT"/>
+		<Event step="544" time="64" value="4" property="zoom" ease="expoOut" type="tweenShaderProperty" startValue="1" name="Mirror"/>
+		<Event step="544" time="16" value="1" property="weight" ease="expoOut" type="tweenShaderProperty" startValue="2" name="GODRAYS"/>
+		<Event step="544" time="8" value="0.5" property="transparency" ease="elasticOut" type="tweenShaderProperty" startValue="0" name="CHESS"/>
+		<Event step="544" time="240" value="0" property="value" ease="linear" type="tweenModifierValue" startValue="5400" name="ZNOTE"/>
+		<Event step="544" time="32" value="1" property="chessSize" ease="expoOut" type="tweenShaderProperty" startValue="10" name="CHESS"/>
+		<Event step="544" time="240" value="0" property="x" ease="linear" type="tweenShaderProperty" startValue="15" name="Mirror"/>
+		<Event step="544" time="16" value="-20" property="z" ease="quintOut" type="tweenModifierValue" startValue="0" name="Rotate"/>
+		<Event step="544" time="240" value="0" property="y" ease="circInOut" type="tweenShaderProperty" startValue="-15" name="Mirror"/>
+		<Event step="544" time="16" value="1" property="density" ease="expoOut" type="tweenShaderProperty" startValue="4" name="GODRAYS"/>
+		<Event step="544" time="16" value="1.2" property="exposure" ease="expoOut" type="tweenShaderProperty" startValue="2" name="GODRAYS"/>
+		<Event step="544" time="16" value="0" property="effect" ease="expoOut" type="tweenShaderProperty" startValue="0.5" name="Cinematic"/>
+		<Event step="550" time="4" value="0" property="value" ease="circOut" type="tweenModifierValue" startValue="20" name="XSPLIT"/>
+		<Event step="552" time="16" value="0" property="y" ease="quartInOut" type="tweenModifierValue" startValue="360" name="Rotate"/>
+		<Event step="560" time="32" value="20" property="z" ease="quintInOut" type="tweenModifierValue" startValue="-20" name="Rotate"/>
+		<Event step="576" time="4" value="0" property="value" ease="circOut" type="tweenModifierValue" startValue="-20" name="XSPLIT"/>
+		<Event step="582" time="4" value="0" property="value" ease="circOut" type="tweenModifierValue" startValue="20" name="XSPLIT"/>
+		<Event step="584" time="16" value="0" property="y" ease="quartInOut" type="tweenModifierValue" startValue="-360" name="Rotate"/>
+		<Event step="592" time="32" value="-20" property="z" ease="quintInOut" type="tweenModifierValue" startValue="20" name="Rotate"/>
+		<Event step="592" time="4" value="0" property="value" ease="circOut" type="tweenModifierValue" startValue="-20" name="XSPLIT"/>
+		<Event step="598" time="4" value="0" property="value" ease="circOut" type="tweenModifierValue" startValue="20" name="XSPLIT"/>
+		<Event step="604" time="2" value="-20" property="value" ease="expoOut" type="tweenModifierValue" startValue="0" name="YSPLIT"/>
+		<Event step="606" time="2" value="20" property="value" ease="circIn" type="tweenModifierValue" startValue="-20" name="YSPLIT"/>
+		<Event step="608" time="4" value="0" property="value" ease="circOut" type="tweenModifierValue" startValue="-20" name="XSPLIT"/>
+		<Event step="608" time="8" value="0" property="value" ease="circOut" type="tweenModifierValue" startValue="20" name="YSPLIT"/>
+		<Event step="614" time="4" value="0" property="value" ease="circOut" type="tweenModifierValue" startValue="20" name="XSPLIT"/>
+		<Event step="616" time="16" value="0" property="y" ease="quartInOut" type="tweenModifierValue" startValue="360" name="Rotate"/>
+		<Event step="624" time="32" value="20" property="z" ease="quintInOut" type="tweenModifierValue" startValue="-20" name="Rotate"/>
+		<Event step="640" time="4" value="0" property="value" ease="circOut" type="tweenModifierValue" startValue="-20" name="XSPLIT"/>
+		<Event step="646" time="4" value="0" property="value" ease="circOut" type="tweenModifierValue" startValue="20" name="XSPLIT"/>
+		<Event step="648" time="16" value="0" property="y" ease="quartInOut" type="tweenModifierValue" startValue="-360" name="Rotate"/>
+		<Event step="656" time="4" value="0" property="value" ease="circOut" type="tweenModifierValue" startValue="-20" name="XSPLIT"/>
+		<Event step="656" time="32" value="-20" property="z" ease="quintInOut" type="tweenModifierValue" startValue="20" name="Rotate"/>
+		<Event step="662" time="4" value="0" property="value" ease="circOut" type="tweenModifierValue" startValue="20" name="XSPLIT"/>
+		<Event step="668" time="2" value="20" property="value" ease="circOut" type="tweenModifierValue" startValue="0" name="YSPLIT"/>
+		<Event step="670" time="2" value="-20" property="value" ease="circIn" type="tweenModifierValue" startValue="20" name="YSPLIT"/>
+		<Event step="672" time="4" value="0" property="value" ease="circOut" type="tweenModifierValue" startValue="-20" name="YSPLIT"/>
+		<Event step="672" time="112" value="1" property="zoom" ease="expoIn" type="tweenShaderProperty" startValue="4" name="Mirror"/>
+		<Event step="680" time="16" value="0" property="x" ease="quartInOut" type="tweenModifierValue" startValue="360" name="Rotate"/>
+		<Event step="688" time="32" value="20" property="z" ease="quintInOut" type="tweenModifierValue" startValue="-20" name="Rotate"/>
+		<Event step="712" time="16" value="0" property="x" ease="quartInOut" type="tweenModifierValue" startValue="-360" name="Rotate"/>
+		<Event step="720" time="32" value="-20" property="z" ease="quintInOut" type="tweenModifierValue" startValue="20" name="Rotate"/>
+		<Event step="744" time="16" value="0" property="x" ease="quartInOut" type="tweenModifierValue" startValue="360" name="Rotate"/>
+		<Event step="752" time="32" value="20" property="z" ease="quintInOut" type="tweenModifierValue" startValue="-20" name="Rotate"/>
+		<Event step="768" time="16" value="0" property="density" ease="expoIn" type="tweenShaderProperty" startValue="1" name="GODRAYS"/>
+		<Event step="768" time="16" value="0" property="weight" ease="expoIn" type="tweenShaderProperty" startValue="1" name="GODRAYS"/>
+		<Event step="768" time="16" value="-1000" property="value" ease="circIn" type="tweenModifierValue" startValue="0" name="YDAD"/>
+		<Event step="768" time="16" value="0" property="value" ease="expoIn" type="tweenModifierValue" startValue="1.5" name="NMV2"/>
+		<Event step="768" time="16" value="0" property="transparency" ease="expoIn" type="tweenShaderProperty" startValue="0.5" name="CHESS"/>
+		<Event step="776" time="16" value="180" property="value" ease="circInOut" type="tweenModifierValue" startValue="0" name="ANGLEZNOTESDAD"/>
+		<Event step="776" time="16" value="0" property="x" ease="quartInOut" type="tweenModifierValue" startValue="-360" name="Rotate"/>
+		<Event step="784" time="16" value="-325" property="value" ease="backOut" type="tweenModifierValue" startValue="0" name="xBF"/>
+		<Event step="784" time="4" value="3" property="contrast" ease="expoOut" type="tweenShaderProperty" startValue="1" name="Colors"/>
+		<Event step="784" time="16" value="325" property="value" ease="circOut" type="tweenModifierValue" startValue="0" name="xDAD"/>
+		<Event step="784" time="4" value="1" property="speed" ease="cubeInOut" type="tweenModifierValue" startValue="4" name="NMV2"/>
+		<Event step="784" time="8" value="0" property="z" ease="backOut" type="tweenModifierValue" startValue="20" name="Rotate"/>
+		<Event step="792" time="16" value="200" property="value" ease="circInOut" type="tweenModifierValue" startValue="0" name="xALL"/>
+		<Event step="792" time="16" value="150" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="180" name="ANGLEZNOTESDAD"/>
+		<Event step="792" time="16" value="1" property="contrast" ease="circInOut" type="tweenShaderProperty" startValue="3" name="Colors"/>
+		<Event step="792" time="16" value="1" property="value" ease="elasticInOut" type="tweenModifierValue" startValue="0" name="NMV1"/>
+		<Event step="792" time="16" value="50" property="speed" ease="circInOut" type="tweenModifierValue" startValue="1" name="NMV2"/>
+		<Event step="792" time="8" value="0.1" property="value" ease="circInOut" type="tweenModifierValue" startValue="0" name="NMV2"/>
+		<Event step="800" time="8" value="30" property="value" ease="bounceOut" type="tweenModifierValue" startValue="0" name="InvertNotes-DAD"/>
+		<Event step="808" time="16" value="-30" property="value" ease="bounceInOut" type="tweenModifierValue" startValue="30" name="InvertNotes-DAD"/>
+		<Event step="808" time="16" value="210" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="150" name="ANGLEZNOTESDAD"/>
+		<Event step="808" time="16" value="-200" property="value" ease="circInOut" type="tweenModifierValue" startValue="200" name="xALL"/>
+		<Event step="824" time="16" value="150" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="210" name="ANGLEZNOTESDAD"/>
+		<Event step="824" time="16" value="200" property="value" ease="circInOut" type="tweenModifierValue" startValue="-200" name="xALL"/>
+		<Event step="840" time="16" value="210" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="150" name="ANGLEZNOTESDAD"/>
+		<Event step="840" time="16" value="-200" property="value" ease="circInOut" type="tweenModifierValue" startValue="200" name="xALL"/>
+		<Event step="856" time="16" value="150" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="210" name="ANGLEZNOTESDAD"/>
+		<Event step="856" time="16" value="200" property="value" ease="circInOut" type="tweenModifierValue" startValue="-200" name="xALL"/>
+		<Event step="872" time="16" value="210" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="150" name="ANGLEZNOTESDAD"/>
+		<Event step="872" time="16" value="-200" property="value" ease="circInOut" type="tweenModifierValue" startValue="200" name="xALL"/>
+		<Event step="888" time="16" value="150" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="210" name="ANGLEZNOTESDAD"/>
+		<Event step="888" time="16" value="200" property="value" ease="circInOut" type="tweenModifierValue" startValue="-200" name="xALL"/>
+		<Event step="904" time="16" value="210" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="150" name="ANGLEZNOTESDAD"/>
+		<Event step="904" time="16" value="-200" property="value" ease="circInOut" type="tweenModifierValue" startValue="200" name="xALL"/>
+		<Event step="912" time="4" value="0" property="value" ease="circOut" type="tweenModifierValue" startValue="30" name="XSPLIT"/>
+		<Event step="912" time="4" value="-5" property="value" ease="expoOut" type="tweenModifierValue" startValue="0" name="ZPar"/>
+		<Event step="918" time="4" value="0" property="value" ease="circOut" type="tweenModifierValue" startValue="-30" name="XSPLIT"/>
+		<Event step="918" time="4" value="-5" property="value" ease="expoOut" type="tweenModifierValue" startValue="0" name="ZImpar"/>
+		<Event step="920" time="16" value="150" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="210" name="ANGLEZNOTESDAD"/>
+		<Event step="920" time="16" value="200" property="value" ease="circInOut" type="tweenModifierValue" startValue="-200" name="xALL"/>
+		<Event step="924" time="4" value="0" property="value" ease="circOut" type="tweenModifierValue" startValue="30" name="XSPLIT"/>
+		<Event step="924" time="4" value="0" property="value" ease="expoOut" type="tweenModifierValue" startValue="-5" name="ZImpar"/>
+		<Event step="924" time="4" value="0" property="value" ease="expoOut" type="tweenModifierValue" startValue="-5" name="ZPar"/>
+		<Event step="926" time="2" value="-30" property="value" ease="circIn" type="tweenModifierValue" startValue="4.019" name="XSPLIT"/>
+		<Event step="926" time="2" value="2" property="value" ease="circIn" type="tweenModifierValue" startValue="-0.156" name="ZImpar"/>
+		<Event step="926" time="2" value="2" property="value" ease="circIn" type="tweenModifierValue" startValue="-0.156" name="ZPar"/>
+		<Event step="928" time="4" value="0" property="value" ease="circOut" type="tweenModifierValue" startValue="-30" name="XSPLIT"/>
+		<Event step="928" time="4" value="0" property="value" ease="circOut" type="tweenModifierValue" startValue="2" name="ZImpar"/>
+		<Event step="928" time="4" value="0" property="value" ease="circOut" type="tweenModifierValue" startValue="2" name="ZPar"/>
+		<Event step="936" time="16" value="210" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="150" name="ANGLEZNOTESDAD"/>
+		<Event step="936" time="16" value="-200" property="value" ease="circInOut" type="tweenModifierValue" startValue="200" name="xALL"/>
+		<Event step="952" time="16" value="150" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="210" name="ANGLEZNOTESDAD"/>
+		<Event step="952" time="16" value="200" property="value" ease="circInOut" type="tweenModifierValue" startValue="-200" name="xALL"/>
+		<Event step="968" time="16" value="210" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="150" name="ANGLEZNOTESDAD"/>
+		<Event step="968" time="16" value="-200" property="value" ease="circInOut" type="tweenModifierValue" startValue="200" name="xALL"/>
+		<Event step="984" time="16" value="150" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="210" name="ANGLEZNOTESDAD"/>
+		<Event step="984" time="16" value="200" property="value" ease="circInOut" type="tweenModifierValue" startValue="-200" name="xALL"/>
+		<Event step="1000" time="16" value="210" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="150" name="ANGLEZNOTESDAD"/>
+		<Event step="1000" time="16" value="-200" property="value" ease="circInOut" type="tweenModifierValue" startValue="200" name="xALL"/>
+		<Event step="1016" time="16" value="150" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="210" name="ANGLEZNOTESDAD"/>
+		<Event step="1016" time="16" value="200" property="value" ease="circInOut" type="tweenModifierValue" startValue="-200" name="xALL"/>
+		<Event step="1024" time="16" value="0" property="value" ease="expoIn" type="tweenModifierValue" startValue="1" name="NMV1"/>
+		<Event step="1032" time="16" value="210" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="150" name="ANGLEZNOTESDAD"/>
+		<Event step="1032" time="8" value="0" property="value" ease="circIn" type="tweenModifierValue" startValue="200" name="xALL"/>
+		<Event step="1040" time="16" value="0" property="value" ease="elasticOut" type="tweenModifierValue" startValue="180" name="ANGLEZNOTESDAD"/>
+		<Event step="1040" time="16" value="-1000" property="value" ease="backIn" type="tweenModifierValue" startValue="0" name="yALL"/>
+		<Event step="1040" time="8" value="0" property="value" ease="expoOut" type="tweenModifierValue" startValue="0.1" name="NMV2"/>
+		<Event step="1040" time="8" value="0" property="value" ease="elasticOut" type="tweenModifierValue" startValue="-50" name="xALL"/>
+	</Events>
+</Modchart>

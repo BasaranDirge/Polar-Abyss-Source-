@@ -1,0 +1,27 @@
+<Modchart>
+	<Init>
+		<Shader camHUD="false" camOther="false" camGame="true" shader="M/color" name="Colors-settings" color="#545454">
+			<Property value="1" name="contrast"/>
+			<Property value="1" name="saturation"/>
+			<Property value="0" name="temperature"/>
+		</Shader>
+		<Shader camHUD="false" camOther="false" camGame="true" shader="colorswap" name="CS-2" color="#545454">
+			<Property value="-1" name="brt"/>
+			<Property value="0" name="sat"/>
+			<Property value="0" name="hue"/>
+		</Shader>
+		<Modifier strumID="-1" strumLineID="0" value="0" name="SPEEDOpp" modifier="speed" color="#545454"/>
+		<Modifier strumID="-1" strumLineID="-1" value="0" name="zALL" modifier="z" color="#545454"/>
+	</Init>
+	<Events>
+		<Event step="0" time="4" value="1" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="0" name="SPEEDOpp"/>
+		<Event step="0" time="0" value="-750" property="value" ease="cubeInOut" type="tweenModifierValue" startValue="0" name="zALL"/>
+		<Event step="0" time="32" value="1" property="contrast" ease="expoInOut" type="tweenShaderProperty" startValue="2" name="Colors-settings"/>
+		<Event step="0" time="4" value="-1" property="brt" ease="expoOut" type="tweenShaderProperty" startValue="0" name="CS-2"/>
+		<Event step="4" time="4" value="-1" property="brt" ease="expoOut" type="tweenShaderProperty" startValue="0" name="CS-2"/>
+		<Event step="8" time="3" value="-1" property="brt" ease="expoOut" type="tweenShaderProperty" startValue="0" name="CS-2"/>
+		<Event step="11" time="3" value="-1" property="brt" ease="expoOut" type="tweenShaderProperty" startValue="0" name="CS-2"/>
+		<Event step="14" time="4" value="0" property="brt" ease="expoInOut" type="tweenShaderProperty" startValue="-1" name="CS-2"/>
+		<Event step="16" time="16" value="0" property="value" ease="expoOut" type="tweenModifierValue" startValue="-750" name="zALL"/>
+	</Events>
+</Modchart>
